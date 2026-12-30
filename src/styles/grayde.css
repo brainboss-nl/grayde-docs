@@ -1,0 +1,51 @@
+/* Grayde colors: orange #E19D47, navy #012A55, midnight #010F25.
+   Brainboss supporting colors: blueprint #004485, frost #DEEDFC. */
+:root {
+  --sl-font: 'Poppins', Arial, sans-serif;
+
+  /* Dark theme (Starlight's default root) */
+  --sl-color-accent-low: #012a55;
+  --sl-color-accent: #b57c38;
+  --sl-color-accent-high: #edc490;
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #e6edf6;
+  --sl-color-gray-2: #c0cbda;
+  --sl-color-gray-3: #93a4ba;
+  --sl-color-gray-4: #4a6080;
+  --sl-color-gray-5: #1b3a5f;
+  --sl-color-gray-6: #04203f;
+  --sl-color-black: #010f25;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #deedfc;
+  --sl-color-accent: #004485;
+  --sl-color-accent-high: #012a55;
+  --sl-color-white: #012a55;
+  --sl-color-gray-1: #141414;
+  --sl-color-gray-2: #2b3442;
+  --sl-color-gray-3: #525c6b;
+  --sl-color-gray-4: #6b7280;
+  --sl-color-gray-5: #bfc5cd;
+  --sl-color-gray-6: #deedfc;
+  --sl-color-gray-7: #f3f8fe;
+  --sl-color-black: #ffffff;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 500;
+}
+
+.site-title img {
+  height: 1.75rem;
+  width: auto;
+}
+
+/* Orange stays an accent: the line under the header and the current page marker. */
+header.header {
+  border-bottom: 2px solid #e19d47;
+}
+
+.sidebar-content a[aria-current='page'] {
+  box-shadow: inset 3px 0 0 #e19d47;
+}
