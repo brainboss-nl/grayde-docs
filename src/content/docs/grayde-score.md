@@ -32,6 +32,7 @@ Open a work item to see the panel.
 
 - **You create, change, or assign a work item:** Grayde assesses it shortly afterward.
 - **A quality standard changes:** Grayde reassesses the affected open work items in the background.
+- **The number of child work items changes:** Grayde reassesses the open parent if a quality standard uses [these counts](../search-with-jql/#child-work-item-fields).
 - **You resolve a work item:** Grayde does one final assessment. The score then stays as it is.
 - **You reopen a work item:** normal assessments resume.
 
