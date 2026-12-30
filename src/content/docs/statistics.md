@@ -8,7 +8,7 @@ Grayde calculates the average Grayde score once a day.
 ## Statistics pages
 
 - **For the whole site:** open **Grayde** from the apps menu and go to **Statistics**.
-- **For one space:** open **Grayde statistics** in that space.
+- **For one space:** open **Grayde** in that space.
 
 Choose a daily, weekly, monthly, or yearly view. The chart shows two bars per period.
 

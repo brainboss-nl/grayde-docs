@@ -10,6 +10,7 @@ Grayde runs on [Atlassian Forge](https://developer.atlassian.com/platform/forge/
 | Data | Where |
 |---|---|
 | Score and result per standard | On the work item in Jira |
+| Number of child work items per status category | On the parent work item in Jira |
 | Final assessment of resolved work items | Forge storage, hosted by Atlassian |
 | Quality standards | Forge storage, hosted by Atlassian |
 | Daily statistics | Forge storage, hosted by Atlassian |
